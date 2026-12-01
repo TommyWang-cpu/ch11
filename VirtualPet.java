@@ -1,4 +1,4 @@
- /*VirtualPet(String name, int hunger, int happiness) 
+/*VirtualPet(String name, int hunger, int happiness) 
   * getName(), getHunger(), getHappiness()
  
   * void feed()
@@ -10,6 +10,7 @@
 
 public class VirtualPet{
 	
+	private String name;
 	private int hunger;
 	private int happiness;
 	
@@ -23,7 +24,7 @@ public class VirtualPet{
 	
 	public VirtualPet(String name, int hunger, int happiness){
 		
-		if (name.length > 0){
+		if (name.length() > 0){
 			this.name = name;
 		} else 
 			 System.out.println("Error: Please give a name to your pet");
@@ -46,7 +47,7 @@ public class VirtualPet{
 	}
 	
 	public String getName(){
-		return name;
+		return this.name;
 	}
 	
 	public int getHunger(){
@@ -64,11 +65,12 @@ public class VirtualPet{
 			hunger = 0;
 		}
 		
-		//return hunger;
+		hunger = hunger;
 	}
 	
 	public void play(){
 		hunger ++;
+		happiness += 2;
 		
 		if (hunger > 10){
 			hunger = 10;
@@ -78,8 +80,18 @@ public class VirtualPet{
 			happiness = 10;
 		}
 		
-		//return hunger;
-		//return happiness;
+		hunger = hunger;
+		happiness = happiness;
+	}
+	
+	public boolean isHappy(){
+		
+		if (happiness >= 7 && hunger <= 4){
+			return true;
+		} 
+		
+		return false;
+		
 	}
 	
 	 public String toString() {
