@@ -59,11 +59,8 @@ public class Duration{
 	
 	public Duration add(Duration other){
 		
-		/*hours = other.hours;
-		minutes = other.minutes;
-		seconds = other.seconds;
-		*/
-		
+	return new Duration(getTotalSeconds() + other.getTotalSeconds());
+	
 	}
 	
 	public void increment(int secs){
