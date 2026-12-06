@@ -1,3 +1,14 @@
+/*
+  * Hero(String name, int maxHp, int power)
+  * getName(), getHp(), getPower()
+  * static int getHeroCount()
+  * boolean isDefeated()
+  * void takeDamage(int amount)
+  * void heal(int amount)
+  * boolean attack(Hero target)
+  * String toString()
+*/
+
 public class Hero {
 
     private String name;
